@@ -1,3 +1,4 @@
+import 'package:angeldev_updater/updater_banner.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -40,6 +41,7 @@ class MyApp extends ConsumerWidget {
     return MaterialApp.router(
       title: 'Snake Evolution',
       debugShowCheckedModeBanner: false,
+      builder: (context, child) => AngelDevUpdateBanner(appId: 'snake-evolution', child: child!),
       themeMode: themeMode,
       theme: ThemeData(
         useMaterial3: true,
